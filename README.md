@@ -115,3 +115,11 @@
 
 <!--horizontal divider(gradiant)-->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+
+## Proyectos destacados
+
+- [miebau.es](https://miebau.es) — Recursos EvAU/PAU, SEO y contenido.
+- [derechoslaborales.es](https://derechoslaborales.es) — Next.js, TypeScript y MDX.
+
+Busco un puesto junior de frontend o soporte IT, en remoto o en la Región de Murcia. Estoy preparando la certificación Microsoft SC-900 y soy docente invitado en másteres de AMIR/Healthcademia.
