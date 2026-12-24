@@ -50,6 +50,8 @@
 | [🔗 Herbolario](https://herbolario-bosque-encantado-cieza.netlify.app/) | Web corporativa para Pyme de herbolario | HTML · CSS · JS |
 | [📁 TFG Cuidadores](https://github.com/Carpiox/TFG) | Plataforma de gestión de pacientes y medicación con calendario | PHP · MySQL · Angular |
 | [📁 Sistema Peluquería](https://github.com/Carpiox/peluqueria) | Reservas online con panel de administración y autenticación | PHP · MySQL · JS |
+| [miebau.es](https://miebau.es) | Recursos EvAU/PAU, SEO y contenido | SEO · Contenido |
+| [derechoslaborales.es](https://derechoslaborales.es) | Derechos laborales | Next.js · TypeScript · MDX |
 
 </div>
 
@@ -117,9 +119,5 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 
-## Proyectos destacados
-
-- [miebau.es](https://miebau.es) — Recursos EvAU/PAU, SEO y contenido.
-- [derechoslaborales.es](https://derechoslaborales.es) — Next.js, TypeScript y MDX.
 
 Busco un puesto junior de frontend o soporte IT, en remoto o en la Región de Murcia. Estoy preparando la certificación Microsoft SC-900 y soy docente invitado en másteres de AMIR/Healthcademia.
